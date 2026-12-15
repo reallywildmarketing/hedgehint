@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>overlapping currency arrows</title>
+  <path fill="#cfd1ff" d="M24 2C33 2 45 10 46 22c1 12-9 23-21 24C13 47 2 37 2 25 2 14 13 2 24 2Z"/>
+  <path d="M7 15h29l-6-6m6 6-6 6 M41 32H12l6-6m-6 6 6 6 M23 11v27" fill="none" stroke="#30267f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

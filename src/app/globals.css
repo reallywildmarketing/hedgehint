@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body), -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-display), -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Identity colours (see SKILL.md design registry). */
+@theme {
+  --color-amber-50: #f4f2ff;
+  --color-amber-100: #e9e5ff;
+  --color-amber-200: #d5ceff;
+  --color-amber-300: #b6aaff;
+  --color-amber-400: #8f7dff;
+  --color-amber-500: #6f58ff;
+  --color-amber-600: #533afd;
+  --color-amber-700: #4129d0;
+  --color-amber-800: #3321a3;
+  --color-amber-900: #1f1668;
+  --color-amber-950: #120c40;
+  --color-slate-50: #f6f9fc;
+  --color-slate-100: #eef3f8;
+  --color-slate-200: #e5edf5;
+  --color-slate-300: #cbd8e6;
+  --color-slate-400: #8da2b8;
+  --color-slate-500: #627d98;
+  --color-slate-600: #486581;
+  --color-slate-700: #334e68;
+  --color-slate-800: #1c3856;
+  --color-slate-900: #061b31;
+  --color-slate-950: #030e1a;
+  --color-brand: #533afd;
+  --color-brand-dark: #4129d0;
+}
+
+/* Product identity */
+.brand { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--font-display), sans-serif; font-size: 1.4rem; line-height: 1; letter-spacing: -.02em; font-weight: 600; color: #061b31; }
+.brand img { width: 2rem; height: 2rem; object-fit: contain; }
+.brand-light { color: #fff; }
+body { background: #f6f9fc; color: #061b31; }
+.app-main h1 { font-weight: 300; font-size: 1.9rem; letter-spacing: -.02em; }
+.app-main .rounded-xl { border-radius: 6px; }
+.app-main { width: 100%; max-width: 64rem; margin: 0 auto; padding: 0 1.5rem 3rem; }
+.app-header { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid #e5edf5; }
+.app-header::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, #533afd, #ff6ee0, #ff9d2e); }
+.app-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1.5rem; }
+.app-nav { display: flex; gap: .25rem; overflow-x: auto; padding: 0 1.1rem .5rem; }
+.app-nav a { white-space: nowrap; border-radius: 4px; padding: .45rem .75rem; font-size: .875rem; color: #486581; }
+.app-nav a:hover { background: #f6f9fc; }
+.app-nav a[aria-current="page"] { color: #533afd; background: #f4f2ff; font-weight: 500; }
+.auth-page { flex: 1; display: flex; align-items: center; justify-content: center; padding: 3rem 1rem; background: linear-gradient(157deg, #a7c4ff 0%, #ffb0d8 16%, #ffb86b 27%, #f6f9fc 27.2%); }
+.auth-card { width: 100%; max-width: 26rem; background: #fff; border-radius: 8px; padding: 2rem; box-shadow: 0 30px 60px -20px rgba(6,27,49,.25); }
+.auth-title { margin-top: 1.5rem; font-family: var(--font-serif); font-size: 1.9rem; font-weight: 300; letter-spacing: -.02em; }
+.auth-intro { margin: .25rem 0 1.5rem; font-size: .9rem; color: #486581; }
+.auth-alt { margin-top: 1rem; font-size: .875rem; color: #486581; }
+.auth-alt a { color: #533afd; font-weight: 500; text-decoration: underline; }
+.field { display: block; font-size: .85rem; font-weight: 500; color: #334e68; }
+.field input { display: block; width: 100%; margin-top: .3rem; border: 1px solid #cbd8e6; border-radius: 4px; padding: .6rem .75rem; font-weight: 400; color: #061b31; background: #fff; }
+.field input:focus { outline: 2px solid #533afd; outline-offset: 0; }
+.btn-primary { display: inline-flex; justify-content: center; border-radius: 4px; background: #533afd; color: #fff; padding: .7rem 1rem; font-weight: 500; cursor: pointer; }
+.btn-primary:hover { background: #4129d0; }
+.btn-primary:disabled { opacity: .55; }
+.form-error { border-radius: 4px; background: #fff1f2; color: #be123c; padding: .5rem .75rem; font-size: .875rem; }
